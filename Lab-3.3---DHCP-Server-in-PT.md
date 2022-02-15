@@ -8,4 +8,4 @@ To do this click on the services tab of the DHCP server and navigate to the DHCP
 
 ### IP Helper Address
 --------
-IP helper lets you assign the IP address of the DHCP server on the vlan interfaces within switches on the network. This is a crucial step and you will not be able to deliver DHCP services to the network without it. 
+IP helper lets you assign the IP address of the DHCP server on the vlan interfaces within switches on the network. This is a crucial step and you will not be able to deliver DHCP services to the network without it. To do this, first click on the switch you would like to configure. This will bring up its menu and then click on the CLI tab. After this you will need to type the command `enable` and then `configure`. Now that you are in configure mode you need to 

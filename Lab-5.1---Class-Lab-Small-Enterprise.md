@@ -1,0 +1,1 @@
+In this lab we were tasked with creating our own subnet in class except this time instead of in packet tracer we were working with the physical hardware. This article will be notes on the process of doing this with real hardware. 

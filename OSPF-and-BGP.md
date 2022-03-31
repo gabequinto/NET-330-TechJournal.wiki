@@ -7,4 +7,9 @@ After running the above command you must define all of the directly connected ne
 
 `network network_address wildcard_mask area 0`
 
+To check routes:
+
+`sh ip route`
+
+
 
